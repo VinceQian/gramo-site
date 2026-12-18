@@ -1,210 +1,198 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Gramo by Equimeal — the smart spoon that automatically weighs every bite. Smart Weighing, Clear Eating.">
-  <title>Gramo — Smart Weighing, Clear Eating. | Equimeal</title>
-  <link rel="stylesheet" href="css/main.css">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Gramo Spoon automatically weighs and records bites as you eat. Review your portions and estimated calories in the Gramo app.">
+  <title>Gramo | A spoon that keeps track</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="css/site.css">
+  <script src="js/site.js" defer></script>
+  <script src="js/bite-demo.js" defer></script>
+  <link rel="stylesheet" href="css/field.css">
+  <script defer src="js/field.js"></script>
 </head>
 <body>
-
-  <!-- Navigation -->
-  <nav class="navbar">
-    <div class="nav-container">
-      <a href="index.html" class="nav-logo">Gramo <small>by Equimeal</small></a>
-      <ul class="nav-menu">
-        <li><a href="index.html" class="nav-link active">Overview</a></li>
-        <li><a href="about.html" class="nav-link">About</a></li>
-        <li><a href="team.html" class="nav-link">Team</a></li>
-        <li><a href="innovation.html" class="nav-link">Innovation</a></li>
-        <li><a href="gallery.html" class="nav-link">Gallery</a></li>
-        <li><a href="market.html" class="nav-link">Market</a></li>
-        <li><a href="technology.html" class="nav-link">Technology</a></li>
-        <li><a href="contact.html" class="nav-link">Contact</a></li>
-      </ul>
-      <button class="menu-toggle" aria-label="Menu"><span></span><span></span></button>
-    </div>
-  </nav>
-
-  <!-- Hero -->
-  <header class="hero anim">
-    <h1 class="h-hero">Gramo.</h1>
-    <p class="hero-tagline">Smart Weighing, Clear Eating.</p>
-    <div class="hero-links">
-      <a href="innovation.html" class="link-chevron">Discover the innovation</a>
-      <a href="technology.html" class="link-chevron">See the technology</a>
-    </div>
-    <div class="hero-media">
-      <img src="assets/hero-spoon.jpg" alt="Gramo smart spoon floating on a light studio background">
-    </div>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <nav class="nav frame" aria-label="Main navigation">
+      <a class="wordmark" href="index.html" aria-label="Gramo home">gramo<span>.</span></a>
+      <button class="nav-toggle" type="button" aria-controls="site-links" aria-expanded="false">Menu</button>
+      <div class="nav-links" id="site-links">
+        <a href="index.html" aria-current="page">Product</a>
+        <a href="how-it-works.html">How it works</a>
+        <a href="technology.html">Technology</a>
+        <a href="story.html">Our story</a>
+      </div>
+      <div class="nav-end"><a href="faq.html" class="nav-faq">FAQ</a><a class="version-link" href="b/index.html" aria-label="Switch to version B"><span>Version </span>B</a></div>
+    </nav>
   </header>
+  <main id="main">
+    <header class="frame masthead" id="spoon">
+      <div class="masthead-title">
+        <p class="eyebrow">Gramo Spoon</p>
+        <h1>A spoon that<br>keeps track.</h1>
+      </div>
+      <div class="masthead-copy">
+        <p>Gramo Spoon weighs and records bites as you eat. Confirm your dish first, then review your portions and estimated calories in the Gramo app.</p>
+        <a class="button" href="#meal">See a meal with Gramo</a>
+        <p class="masthead-pro"><a class="text-link" href="#pro">Gramo Spoon Pro</a> uses a button-operated camera to capture another view of mixed dishes.</p>
+      </div>
+    </header>
 
-  <!-- Highlights -->
-  <section class="section">
-    <div class="container">
-      <div class="section-head reveal">
-        <p class="eyebrow">Why Gramo</p>
-        <h2 class="h-section">They count what you log.<br>We count what you eat.</h2>
-        <p class="h-sub">Gramo is a calorie-tracking utensil that automatically weighs every bite — no manual logging, no guesswork, nothing to remember.</p>
+    <figure class="cover" data-media="hero">
+      <div class="cover-photo">
+        <picture class="cover-backdrop">
+          <source media="(max-width: 680px)" srcset="assets/concept-table-mobile.webp" width="960" height="720">
+          <img src="assets/concept-table.webp" width="1600" height="900" fetchpriority="high" alt="">
+        </picture>
+        <img class="cover-spoon" src="assets/spoon.webp" width="727" height="1150" fetchpriority="high" alt="Gramo Spoon with a stainless steel bowl and a white handle">
       </div>
-      <div class="grid grid-3">
-        <div class="card reveal">
-          <div class="card-icon">⚖️</div>
-          <h3>Weighs Every Bite</h3>
-          <p>A high-precision load cell built into the spoon measures each spoonful as you eat — mass and calories, per bite, automatically.</p>
-        </div>
-        <div class="card reveal d1">
-          <div class="card-icon">📸</div>
-          <h3>Two-Stage AI Recognition</h3>
-          <p>Snap a photo of your plate. A two-stage recognition process identifies the dish and maps it to calorie data — accuracy that improves with every meal.</p>
-        </div>
-        <div class="card reveal d2">
-          <div class="card-icon">📈</div>
-          <h3>Trend Insights</h3>
-          <p>The app turns raw bites into trends — intake over days and weeks — so balanced eating becomes visible, not vague.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+      <figcaption class="frame cover-caption"><span>Gramo Spoon</span><span>Product concept image</span></figcaption>
+    </figure>
 
-  <!-- App split -->
-  <section class="section gray">
-    <div class="container">
-      <div class="split">
-        <div class="media reveal">
-          <img src="assets/app-mockup.jpg" alt="Gramo companion app showing nutrition tracking">
-        </div>
-        <div class="copy reveal d1">
-          <p class="eyebrow blue">Companion App</p>
-          <h2 class="h-section">Your meals,<br>decoded.</h2>
-          <p class="lede">Gramo syncs with the app over Bluetooth and the cloud. Photo recognition, calorie logging, and intake trends — free tier included, with a Premium AI nutrition agent for deeper guidance.</p>
-          <ul class="check-list">
-            <li>Automatic sync via Bluetooth — zero extra steps</li>
-            <li>Photo-based dish recognition and calorie logging</li>
-            <li>Intake trends and eating insights over time</li>
-            <li>Runs in the browser — no installation required</li>
-          </ul>
-        </div>
-      </div>
-    </div>
-  </section>
+    <section class="section frame meal-story" id="meal">
+      <header class="chapter-head">
+        <div><p class="eyebrow">One meal with Gramo</p><h2>From the first photo<br>to the finished record.</h2></div>
+        <p class="lede">Take a photo and confirm the dish in the iOS app before you eat. Then put the phone down and enjoy your meal.</p>
+      </header>
+      <figure class="media-slot media-slot--video meal-film" data-media="meal-film">
+        <video controls playsinline preload="none" poster="assets/media/meal.webp" width="1920" height="1080" aria-label="Gramo Spoon in use at the table">
+          <source src="assets/media/meal.mp4" type="video/mp4">
+          <a href="assets/media/meal.mp4">Watch Gramo Spoon in use</a>
+        </video>
+        <figcaption>At the table · Gramo Spoon lifts food from the bowl and brings it to the mouth.</figcaption>
+      </figure>
 
-  <!-- Hardware split (dark) -->
-  <section class="section dark">
-    <div class="container">
-      <div class="split">
-        <div class="copy reveal">
-          <p class="eyebrow">Precision Hardware</p>
-          <h2 class="h-section">Engineered down<br>to the gram.</h2>
-          <p class="lede">Gramo's name comes from "gram" — the unit it was built to master. Inside the handle: custom firmware and chipsets, a load cell, and low-power Bluetooth, working as one sensing platform.</p>
-          <ul class="check-list">
-            <li>High-precision load cell, dual-sourced for supply resilience</li>
-            <li>Custom firmware on a Nordic BLE chipset platform</li>
-            <li>Real-time bite data streamed to phone or browser</li>
-            <li>End-to-end chain: spoon → app → cloud → insight</li>
-          </ul>
-          <p style="margin-top: 26px;"><a href="technology.html" class="link-chevron">Explore the technology</a></p>
+      <div class="split split--wide-media meal-beat" id="meal-record">
+        <div class="article-copy">
+          <p class="eyebrow">During the meal</p>
+          <h3>The spoon takes it from here.</h3>
+          <p class="lede">Gramo saves a steady reading. When the spoon touches your lips, the app adds that portion to your meal.</p>
+          <a class="text-link" href="technology.html#inside">See inside the spoon</a>
         </div>
-        <div class="media reveal d1">
-          <img src="assets/tech-detail.jpg" alt="Exploded view of Gramo's internal sensors and electronics" style="border-radius: 28px;">
-        </div>
+        <figure class="bite-module" id="try-a-bite" data-bite-demo data-stage="idle" aria-labelledby="bite-demo-title">
+          <div class="bite-console">
+            <div class="bite-console-heading">
+              <h4 id="bite-demo-title">Try logging a bite.</h4>
+              <span>Example data</span>
+            </div>
+            <div class="bite-workspace">
+              <div class="bite-instrument">
+                <p class="bite-part-label">Spoon reading</p>
+                <p class="bite-readout" data-bite-reading>—</p>
+                <div class="bite-scale" aria-hidden="true">
+                  <span class="bite-marker"></span>
+                </div>
+                <div class="bite-scale-labels" aria-hidden="true"><span>0</span><span>25</span><span>50 g</span></div>
+                <div class="bite-stability" aria-hidden="true"><span></span></div>
+              </div>
+              <div class="bite-receipt">
+                <p class="bite-part-label">Meal record</p>
+                <p class="bite-empty" data-bite-empty>Waiting for the first bite.</p>
+                <dl class="bite-entry" data-bite-entry hidden>
+                  <dt>First bite</dt>
+                  <dd data-bite-amount>+18 g</dd>
+                </dl>
+              </div>
+            </div>
+            <div class="bite-actions" data-bite-actions hidden>
+              <button class="button" type="button" data-bite-action>Weigh a sample bite</button>
+              <p class="bite-status" data-bite-status role="status">Start with an example spoonful.</p>
+            </div>
+          </div>
+          <figcaption>Interactive illustration of automatic logging. The sample record is shown here on the page.</figcaption>
+        </figure>
       </div>
-    </div>
-  </section>
 
-  <!-- Stats -->
-  <section class="section">
-    <div class="container">
-      <div class="section-head reveal">
-        <h2 class="h-section">Built to be used.<br>Priced to be kept.</h2>
-        <p class="h-sub">Passive measurement is our retention engine — and our business model is built around it.</p>
-      </div>
-      <div class="stats">
-        <div class="stat reveal">
-          <div class="num">$<span class="counter" data-target="49">0</span></div>
-          <p>Device price — BOM $28, 43% gross margin</p>
+      <div class="split meal-beat meal-beat--review" id="meal-review">
+        <div class="article-copy">
+          <p class="eyebrow">After the meal</p>
+          <h3>Your meal in the app.</h3>
+          <p class="lede">Three bites of sushi. The first weighed 33 g, the next 49 g and the last 32 g. The app adds them up and estimates the energy for the dish you chose.</p>
+          <a class="text-link" href="how-it-works.html#app">See the app workflow</a>
         </div>
-        <div class="stat reveal d1">
-          <div class="num">$<span class="counter" data-target="4.99">0</span><em>/mo</em></div>
-          <p>Premium subscription — AI nutrition agent</p>
-        </div>
-        <div class="stat reveal d2">
-          <div class="num">&lt;<span class="counter" data-target="50">0</span><em>%</em></div>
-          <p>Target 100-day abandonment vs. 86% industry average</p>
-        </div>
-        <div class="stat reveal d3">
-          <div class="num"><span class="counter" data-target="4.5">0</span><em>★</em></div>
-          <p>Target user rating</p>
+        <div class="meal-app-spread" role="group" aria-label="Gramo app meal screens">
+          <figure class="capture main-shot" data-media="app-review"><a class="magnify" href="assets/field/review.webp" aria-label="Enlarge image. Three sushi bites, 114 grams and an estimated 161 calories"><img src="assets/field/review.webp" width="624" height="1266" alt="Three sushi bites, 114 grams and an estimated 161 calories" decoding="async" loading="lazy"></a><figcaption>114 g in three bites</figcaption></figure>
+          <div class="meal-app-insets">
+            <figure class="capture " data-media="app-dish"><a class="magnify" href="assets/field/confirm.webp" aria-label="Enlarge image. The app suggests sushi for the photographed dish"><img src="assets/field/confirm.webp" width="624" height="1266" alt="The app suggests sushi for the photographed dish" decoding="async" loading="lazy"></a><figcaption>Confirm</figcaption></figure>
+            <figure class="capture " data-media="app-bites"><a class="magnify" href="assets/field/bite.webp" aria-label="Enlarge image. The first recorded bite of sushi weighs 33 grams"><img src="assets/field/bite.webp" width="624" height="1266" alt="The first recorded bite of sushi weighs 33 grams" decoding="async" loading="lazy"></a><figcaption>First bite</figcaption></figure>
+          </div>
         </div>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Lifestyle banner -->
-  <section class="section gray" style="padding-top: 0;">
-    <div class="container wide">
-      <div class="banner reveal">
-        <img src="assets/lifestyle.jpg" alt="A person mindfully enjoying a healthy meal with Gramo">
-        <div class="caption">
-          <h3>Precision weighing in every bite.</h3>
-          <p>Making every meal a source of health.</p>
+    <section class="section blackout" id="pro">
+      <div class="frame split split--wide-media pro-feature">
+        <div class="article-copy">
+          <p class="eyebrow">Gramo Spoon Pro</p>
+          <h2>A closer look at mixed dishes.</h2>
+          <p class="lede">A single photo can miss what’s in a spoonful. Press the button on Pro to take a picture while you eat. The camera sends the image to your phone for basic food recognition.</p>
+          <a class="text-link" href="technology.html#pro">Explore the Pro camera</a>
         </div>
+        <figure class="media-slot media-slot--video" data-media="pro-film">
+          <video controls playsinline preload="none" poster="assets/media/pro-meal.webp" width="1920" height="1080" aria-label="Gramo Spoon Pro scooping and lifting a bite of a mixed dish">
+            <source src="assets/media/pro-meal.mp4" type="video/mp4">
+            <a href="assets/media/pro-meal.mp4">Watch Gramo Spoon Pro at the table</a>
+          </video>
+          <figcaption>At the table · A close look at Gramo Spoon Pro with mixed dishes.</figcaption>
+        </figure>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- CTA -->
-  <section class="section">
-    <div class="container cta reveal">
-      <h2 class="h-section">Rethink the spoon.<br>Reimagine the meal.</h2>
-      <p class="h-sub">Meet the team behind Gramo, or get in touch to collaborate.</p>
-      <div class="row">
-        <a href="team.html" class="btn btn-primary">Meet the Team</a>
-        <a href="contact.html" class="link-chevron">Contact us</a>
+    <section class="section frame family-section" id="compare">
+      <header class="chapter-head">
+        <div><p class="eyebrow">Compare models</p><h2>Which Gramo spoon?</h2></div>
+        <p class="lede">Both share the Gramo app, interchangeable heads and a quiet approach to meal recording.</p>
+      </header>
+      <figure class="media-slot media-slot--video model-film" id="studio-film" data-media="model-motion">
+        <video controls playsinline preload="none" poster="assets/media/a-models.webp" width="1920" height="1080" aria-label="Studio film showing Gramo Spoon and Gramo Spoon Pro, from individual details to both spoons side by side">
+          <source src="assets/media/a-models.mp4" type="video/mp4">
+          <a href="assets/media/a-models.mp4">Watch the Gramo studio film</a>
+        </video>
+        <figcaption>In the studio · From a closer look at each spoon to both models side by side.</figcaption>
+      </figure>
+      <div class="family-grid">
+        <article class="family-model">
+          <figure><img src="assets/spoon.webp" width="727" height="1150" loading="lazy" alt="Gramo Spoon product render"></figure>
+          <div><h3>Gramo Spoon</h3><p>Automatically weighs and records bites.</p><a class="text-link" href="how-it-works.html">See the meal workflow</a></div>
+        </article>
+        <article class="family-model">
+          <figure><img src="assets/pro.webp" width="745" height="1150" loading="lazy" alt="Gramo Spoon Pro product render, showing the camera on the handle"></figure>
+          <div><h3>Gramo Spoon Pro</h3><p>Captures food images at the press of a button.</p><a class="text-link" href="technology.html#pro">See the camera workflow</a></div>
+        </article>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <!-- Footer -->
-  <footer class="footer">
-    <div class="container">
-      <div class="footer-grid">
-        <div class="footer-brand">
-          <a href="index.html" class="nav-logo">Gramo <small>by Equimeal</small></a>
-          <p>Equimeal — Equality and Meal. A calorie-tracking utensil that makes weight loss and nutritional management accessible to everyone.</p>
-        </div>
-        <div>
-          <h4>Product</h4>
-          <ul class="footer-links">
-            <li><a href="innovation.html">Innovation</a></li>
-            <li><a href="technology.html">Technology</a></li>
-            <li><a href="gallery.html">Gallery</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Company</h4>
-          <ul class="footer-links">
-            <li><a href="about.html">About Equimeal</a></li>
-            <li><a href="team.html">Team</a></li>
-            <li><a href="market.html">Market</a></li>
-          </ul>
-        </div>
-        <div>
-          <h4>Connect</h4>
-          <ul class="footer-links">
-            <li><a href="contact.html">Contact Us</a></li>
-            <li><a href="mailto:hello@equimeal.com">hello@equimeal.com</a></li>
-          </ul>
+    <section class="head-feature">
+      <div class="frame split">
+        <figure class="field-photo " data-media="head-photo"><a class="magnify" href="assets/field/socket.webp" aria-label="Enlarge image. The removable spoon head and its socket, shown in a 3D rendering"><img src="assets/field/socket.webp" width="1024" height="576" alt="The removable spoon head and its socket, shown in a 3D rendering" decoding="async" loading="lazy"></a><figcaption>The head and handle, shown in 3D.</figcaption></figure>
+        <div class="article-copy">
+          <p class="eyebrow">Interchangeable heads</p>
+          <h2>Keep the handle. Change the head.</h2>
+          <p class="lede">Swap the utensil head to suit the dish. After the meal, detach the head to wash it and wipe the handle dry.</p>
+          <a class="text-link" href="how-it-works.html#care">See how it comes apart</a>
         </div>
       </div>
-      <div class="footer-bottom">
-        <span>Copyright © 2026 Equimeal · TEAM 智味勺 · Conrad Challenge — Health &amp; Nutrition. All rights reserved.</span>
-        <span>Smart Weighing, Clear Eating.</span>
-      </div>
+    </section>
+
+    <section class="section frame end-note">
+      <h2>From our workbench<br>to the dinner table.</h2>
+      <p class="lede">Gramo is a working prototype built by Equimeal, a team of four students.</p>
+      <a class="text-link" href="story.html">Meet the team</a>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="frame footer-grid">
+      <div><a class="wordmark" href="index.html">gramo<span>.</span></a><p>Designed and built by Equimeal.</p></div>
+      <ul>
+        <li><a href="story.html#team">Team</a></li>
+        <li><a href="gallery.html">Photos &amp; video</a></li>
+        <li><a href="business.html">Business plan</a></li>
+        <li><a href="faq.html">FAQ</a></li>
+      </ul>
     </div>
   </footer>
-
-  <script src="js/main.js"></script>
 </body>
 </html>
