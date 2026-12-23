@@ -241,9 +241,3 @@ figcaption { font-size: .875rem; color: var(--muted); line-height: 1.45; }
   .family-model h3 { font-size: clamp(1.25rem, 5.7vw, 1.7rem); }
   .facts > div { grid-template-columns: minmax(0, 1fr); gap: .35rem; }
 }
-
-.nav-end{display:flex;align-items:center;justify-self:end;gap:1rem}
-.version-link{white-space:nowrap;text-decoration:none;color:var(--cherry);border:1px solid currentColor;padding:.5rem .72rem;font-size:.83rem}
-.version-link:hover{background:var(--cherry);color:var(--paper)}
-@media(max-width:760px){.nav-end{grid-row:1;grid-column:3}}
-@media(max-width:480px){.nav{column-gap:.55rem}.nav-end{gap:.55rem}.nav-toggle{padding-inline:.4rem}.version-link{padding:.5rem .65rem}.version-link span{display:none}}
