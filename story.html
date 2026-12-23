@@ -3,7 +3,7 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="The student team behind Gramo and how a meal-tracking app became a working spoon.">
+  <meta name="description" content="Meet the four students who turned a food diary app into a working smart spoon.">
   <title>Our story | Gramo</title>
   <link rel="icon" href="assets/icon.png">
   <link rel="stylesheet" href="css/site.css">
@@ -11,8 +11,11 @@
   <script src="js/site.js" defer></script>
   <link rel="stylesheet" href="css/field.css">
   <script defer src="js/field.js"></script>
+<link rel="alternate" hreflang="en" href="story.html">
+  <link rel="alternate" hreflang="zh-CN" href="zh-story.html">
+  <link rel="stylesheet" href="css/edition.css">
 </head>
-<body>
+<body class="page-story" id="top">
   <a class="skip-link" href="#main">Skip to content</a>
   <header class="site-header">
     <nav class="nav frame" aria-label="Main navigation">
@@ -24,77 +27,74 @@
         <a href="technology.html">Technology</a>
         <a href="story.html" aria-current="page">Our story</a>
       </div>
-      <a href="faq.html" class="nav-faq">FAQ</a>
-    </nav>
+      <div class="nav-tools"><a href="faq.html" class="nav-faq">FAQ</a>
+    <a class="locale" lang="zh-CN" hreflang="zh-CN" href="zh-story.html">中文</a></div></nav>
   </header>
   <main id="main" tabindex="-1">
     <header class="frame page-head">
-      <p class="eyebrow">The team behind Gramo</p>
-      <h1>Four students,<br class="desktop-break"> one workbench.</h1>
-      <p class="lede">We started with an app that could suggest what was on the plate. It still asked people to guess how much they ate. That question took us from a screen to a spoon.</p>
+      <p class="eyebrow">Our story</p>
+      <h1>Four students,<br>one workbench.</h1>
+      <p class="lede">Our first app could identify a dish from a photo, but people still had to guess how much they ate. That’s why we built a spoon that could weigh the food as they ate it.</p>
     </header>
 
     <div class="frame">
-      <figure class="field-photo group-shot" data-media="team-hero"><a class="magnify" href="assets/field/team.webp" aria-label="Enlarge image. The four members of Equimeal with their prototype"><img src="assets/field/team.webp" width="1440" height="1080" alt="The four members of Equimeal with their prototype" decoding="async" loading="lazy"></a><figcaption>Team Equimeal with a Gramo prototype.</figcaption></figure>
+      <figure class="field-photo group-shot" data-media="team-hero"><a class="magnify" href="assets/field/team.webp" aria-label="Enlarge image. The four members of Equimeal with their prototype"><img src="assets/field/team.webp" width="1440" height="1080" alt="The four members of Equimeal with their prototype" decoding="async" loading="eager"></a><figcaption>Team Equimeal with a Gramo prototype</figcaption></figure>
     </div>
 
     <section class="frame section">
       <div class="split split--wide-media">
         <div class="article-copy">
-          <h2>Making the first spoon.</h2>
-          <p>We designed the app flow, flashed the firmware and soldered the connections between the load cell, battery and board. Then we used the connected spoon at the table.</p>
-          <p>Testing over meals helped us cut steps from the recording process. People could set up a meal once and let the spoon record each bite as they ate.</p>
+          <h2>Building the first spoon</h2>
+          <p>We soldered the load cell and battery to the board, wrote the firmware and connected the handle to our app. Then we took the prototype to lunch.</p>
+          <p>At the table, we noticed how often we had to reach for the phone. We simplified the app so that once you confirm a dish, the spoon can log each bite on its own.</p>
         </div>
-        <figure class="field-photo workshop" data-media="workbench-story"><a class="magnify" href="assets/field/wiring.webp" aria-label="Enlarge image. Testing the electronics in a yellow prototype handle beside a phone"><img src="assets/field/wiring.webp" width="1100" height="732" alt="Testing the electronics in a yellow prototype handle beside a phone" decoding="async" loading="lazy"></a><figcaption>Connecting an early prototype to the phone.</figcaption></figure>
+        <figure class="field-photo workshop" data-media="workbench-story"><a class="magnify" href="assets/field/wiring.webp" aria-label="Enlarge image. Testing the electronics in a yellow prototype handle beside a phone"><img src="assets/field/wiring.webp" width="1100" height="732" alt="Testing the electronics in a yellow prototype handle beside a phone" decoding="async" loading="lazy"></a><figcaption>Connecting the prototype to the app</figcaption></figure>
       </div>
     </section>
 
-    <section id="development" class="build-arc frame"><h2 class="h-section">From a printed shell to a working spoon.</h2><div class="build-photos"><figure><a class="magnify" href="assets/field/shells.webp" aria-label="Enlarge image. Early yellow, grey and white handle prototypes alongside the assembled spoon"><img src="assets/field/shells.webp" width="840" height="1120" alt="Early yellow, grey and white handle prototypes alongside the assembled spoon" decoding="async" loading="lazy"></a><figcaption><strong>01 &nbsp; Shape</strong>We printed handle variations to test the grip, button positions and fit.</figcaption></figure><figure><a class="magnify" href="assets/field/open.webp" aria-label="Enlarge image. Electronics fitted into the lower shell beside the lid, buttons and detached spoon head"><img src="assets/field/open.webp" width="840" height="1120" alt="Electronics fitted into the lower shell beside the lid, buttons and detached spoon head" decoding="async" loading="lazy"></a><figcaption><strong>02 &nbsp; Assembly</strong>The weighing beam, board and battery share a narrow space inside the handle.</figcaption></figure><figure><a class="magnify" href="assets/field/pair.webp" aria-label="Enlarge image. Gramo Spoon Pro and Gramo Spoon side by side on the bench"><img src="assets/field/pair.webp" width="840" height="1120" alt="Gramo Spoon Pro and Gramo Spoon side by side on the bench" decoding="async" loading="lazy"></a><figcaption><strong>03 &nbsp; Two models</strong>The standard spoon and the camera model connect to the same app.</figcaption></figure></div></section><section class="frame section" id="team">
+    <section id="development" class="build-arc frame"><h2 class="h-section">From a printed shell to two working models</h2><div class="build-photos"><figure><a class="magnify" href="assets/field/shells.webp" aria-label="Enlarge image. Early yellow, grey and white handle prototypes alongside the assembled spoon"><img src="assets/field/shells.webp" width="840" height="1120" alt="Early yellow, grey and white handle prototypes alongside the assembled spoon" decoding="async" loading="lazy"></a><figcaption><strong>01　Testing the grip</strong>We printed several handles to try different shapes and button positions.</figcaption></figure><figure><a class="magnify" href="assets/field/open.webp" aria-label="Enlarge image. Electronics fitted into the lower shell beside the lid, buttons and detached spoon head"><img src="assets/field/open.webp" width="840" height="1120" alt="Electronics fitted into the lower shell beside the lid, buttons and detached spoon head" decoding="async" loading="lazy"></a><figcaption><strong>02　Fitting the electronics</strong>We arranged the load cell, board and battery inside the narrow handle.</figcaption></figure><figure><a class="magnify" href="assets/field/pair.webp" aria-label="Enlarge image. Gramo Spoon Pro and Gramo Spoon side by side on the bench"><img src="assets/field/pair.webp" width="840" height="1120" alt="Gramo Spoon Pro and Gramo Spoon side by side on the bench" decoding="async" loading="lazy"></a><figcaption><strong>03　Connecting both models</strong>We brought the standard spoon and the camera model into the same app.</figcaption></figure></div></section><section class="frame section" id="team">
       <div class="inner-rule">
-        <h2>Meet Equimeal.</h2><div class="lab-pair"><figure class="field-photo " data-media="work-detail"><a class="magnify" href="assets/field/detail.webp" aria-label="Enlarge image. Two teammates working on a small component at the bench"><img src="assets/field/detail.webp" width="1040" height="692" alt="Two teammates working on a small component at the bench" decoding="async" loading="lazy"></a><figcaption>Fitting the components.</figcaption></figure><figure class="field-photo " data-media="work-testing"><a class="magnify" href="assets/field/testing.webp" aria-label="Enlarge image. Two students checking the early prototype beside a laptop"><img src="assets/field/testing.webp" width="1080" height="720" alt="Two students checking the early prototype beside a laptop" decoding="async" loading="lazy"></a><figcaption>Checking the prototype against the software.</figcaption></figure></div>
+        <h2>Meet Equimeal</h2><div class="lab-pair"><figure class="field-photo " data-media="work-detail"><a class="magnify" href="assets/field/detail.webp" aria-label="Enlarge image. Two teammates working on a small component at the bench"><img src="assets/field/detail.webp" width="1040" height="692" alt="Two teammates working on a small component at the bench" decoding="async" loading="lazy"></a><figcaption>Fitting a component</figcaption></figure><figure class="field-photo " data-media="work-testing"><a class="magnify" href="assets/field/testing.webp" aria-label="Enlarge image. Two students checking the early prototype beside a laptop"><img src="assets/field/testing.webp" width="1080" height="720" alt="Two students checking the early prototype beside a laptop" decoding="async" loading="lazy"></a><figcaption>Testing the hardware and software together</figcaption></figure></div>
         <div class="portrait-grid">
           <article>
-            
+
             <h3>Rain Xu</h3>
-            <p class="portrait-role">Recognition and product</p>
-            <p>Developed the photo recognition flow that brings dish suggestions into the app.</p>
+            <p class="portrait-role">Food recognition</p>
+            <p>Built the photo recognition workflow that suggests dishes in the app.</p>
           </article>
           <article>
-            
+
             <h3>Kim Hu</h3>
             <p class="portrait-role">App and Bluetooth</p>
-            <p>Worked on the iOS meal flow and the Bluetooth link that brings bite records to the phone.</p>
+            <p>Built the meal log in the Gramo app and the Bluetooth connection between the spoon and your phone.</p>
           </article>
           <article>
-            
+
             <h3>Brandon Liu</h3>
             <p class="portrait-role">Hardware and firmware</p>
-            <p>Built and debugged the sensing hardware and embedded firmware.</p>
+            <p>Built and tested the sensors and wrote the firmware that runs on the spoon.</p>
           </article>
           <article>
-            
+
             <h3>Robin Yu</h3>
             <p class="portrait-role">Industrial design</p>
-            <p>Designed enclosure iterations in CAD and turned them into 3D-printed prototypes.</p>
+            <p>Designed the handle in CAD and tested successive 3D-printed prototypes.</p>
           </article>
         </div>
-        <p class="mentor-note">Engineering mentor <strong>Qian Qiqiu</strong> supported the team’s prototype decisions and revisions.</p>
+        <p class="mentor-note">Engineering mentor <strong>Qian Qiqiu</strong> guided the team through prototyping and design revisions.</p>
       </div>
     </section>
   </main>
-  <footer class="site-footer">
-    <div class="frame footer-grid">
-      <div>
-        <a class="wordmark" href="index.html" aria-label="Gramo home">gramo<span>.</span></a>
-        <p>Designed and built by Equimeal.</p>
-      </div>
-      <ul>
-        <li><a href="story.html#team">Meet the team</a></li>
-        <li><a href="gallery.html">Photos &amp; video</a></li>
-        <li><a href="business.html">Business plan</a></li>
-        <li><a href="faq.html">FAQ</a></li>
-      </ul>
-    </div>
-  </footer>
+  <footer class="site-footer"><div class="frame footer-grid">
+  <div class="signature"><a class="wordmark" href="index.html" aria-label="Gramo home">gramo<span>.</span></a><p>Designed and built by Equimeal.</p></div>
+  <div><h2>Explore</h2><ul>
+  <li><a href="story.html#team">Team</a></li><li><a href="gallery.html">Gallery</a></li>
+  <li><a href="business.html">Business plan</a></li></ul></div>
+  <div><h2>Using Gramo</h2><ul>
+  <li><a href="how-it-works.html#app">Connect your spoon</a></li>
+  <li><a href="how-it-works.html#care">Cleaning and care</a></li>
+  <li><a href="faq.html">FAQ</a></li></ul></div>
+  <div class="reach" id="contact"><h2>Contact the team</h2><a href="mailto:hello@equimeal.com">hello@equimeal.com</a> <button type="button" hidden data-copy>Copy</button><p role="status"></p></div>
+  </div><div class="frame return"><a href="#top">Back to top ↑</a></div></footer>
 </body>
 </html>

@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="拆开智味勺，了解称重梁、触唇电极、运动传感器与 Pro 摄像头，查看原型测试结果。">
+  <title>技术原理｜Gramo 智味勺</title>
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="css/site.css">
+  <link rel="stylesheet" href="css/pages.css">
+  <script src="js/site.js" defer></script>
+  <link rel="stylesheet" href="css/field.css">
+  <script defer src="js/field.js"></script>
+<link rel="alternate" hreflang="en" href="technology.html">
+  <link rel="alternate" hreflang="zh-CN" href="zh-technology.html">
+  <link rel="stylesheet" href="css/edition.css">
+</head>
+<body class="page-technology" id="top">
+  <a class="skip-link" href="#main">跳到正文</a>
+  <header class="site-header">
+    <nav class="nav frame" aria-label="主导航">
+      <a class="wordmark" href="zh-index.html" aria-label="智味勺首页">gramo<span>.</span></a>
+      <button class="nav-toggle" type="button" aria-controls="site-links" aria-expanded="false">菜单</button>
+      <div class="nav-links" id="site-links">
+        <a href="zh-index.html">产品</a>
+        <a href="zh-how-it-works.html">使用方法</a>
+        <a href="zh-technology.html" aria-current="page">技术原理</a>
+        <a href="zh-story.html">团队故事</a>
+      </div>
+      <div class="nav-tools"><a href="zh-faq.html" class="nav-faq">常见问题</a>
+    <a class="locale" lang="en" hreflang="en" href="technology.html">EN</a></div></nav>
+  </header>
+  <main id="main" tabindex="-1">
+    <header class="frame page-head">
+      <p class="eyebrow">技术原理</p>
+      <h1>舀起一勺，<br>什么时候算一口？</h1>
+      <p class="lede"><span class="term">标准版</span>把称重和记录分成两步。先称出这一勺有多重，等<span class="term">勺头</span>碰到嘴唇，才把这一口计入本餐。</p>
+      <nav class="jump-links" aria-label="页面目录">
+        <a href="#inside">内部结构</a><a href="#sensing">记录原理</a>
+        <a href="#pro">Pro 摄像头</a>
+        <a href="#results">测试结果</a>
+      </nav>
+    </header>
+
+    <section id="inside" class="film-area" aria-label="智味勺拆解">
+ <div class="film-track"><div class="film-pin">
+ <div class="film-header"><h2>标准版内部结构</h2><button type="button" class="follow" hidden aria-pressed="false">跟随滚动</button></div>
+ <video src="assets/field/inside.mp4" muted playsinline controls preload="none" width="1280" height="720" poster="assets/field/inside.webp" aria-label="从实物切入三维拆解，展示称重、触唇和运动感应部件"></video>
+ <div class="cues" hidden role="group" aria-label="选择视频章节"><button type="button" data-time="0"><span>00:00</span>外观</button><button type="button" data-time="10.65"><span>00:10</span>称重梁</button><button type="button" data-time="12.65"><span>00:12</span>触唇电极</button><button type="button" data-time="14.95"><span>00:14</span>运动传感器</button><button type="button" data-time="20.9"><span>00:20</span>整体结构</button></div>
+ <p class="film-credit">原型实拍与三维拆解 · 25 秒</p></div></div></section><section class="frame section workflow-spread" id="sensing">
+      <div class="split">
+        <figure class="field-photo workshop" data-media="load-cell"><a class="magnify" href="assets/field/beam.webp" aria-label="放大查看，手掌上的金属称重梁和连接导线"><img src="assets/field/beam.webp" width="1200" height="798" alt="手掌上的金属称重梁和连接导线" decoding="async" loading="lazy"></a><figcaption>装入<span class="term">手柄</span>前的<span class="term">称重梁</span></figcaption></figure><div class="article-copy">
+          <h2>从称重到同步</h2>
+          <ol class="rule-list workflow-list">
+            <li><strong>称出重量</strong><p>食物压在<span class="term">勺头</span>上，<span class="term">称重梁</span>会轻微弯曲。HX711 芯片把电信号转换成数字读数。勺子结合<span class="term">运动传感器</span>的数据判断是否平稳，再锁定重量。</p></li>
+            <li><strong>检测触唇</strong><p>握勺时，手指贴着<span class="term">手柄</span>上的金属条。嘴唇一碰到<span class="term">勺头</span>，电路就能检测到电压变化，勺子随即记录这一口的重量。</p></li>
+            <li><strong>同步记录</strong><p>勺子通过<span class="term">蓝牙</span>把重量发给手机。App 根据你确认的菜名，查找对应的营养数据，再按重量<span class="term">估算热量</span>。</p></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section class="section blackout" id="pro">
+      <div class="frame split split--wide-media">
+        <div class="article-copy">
+          <p class="eyebrow"><span class="term">智味勺</span> Pro</p>
+          <h2>手柄上的摄像头</h2>
+          <p>镜头朝向勺里的食物。按下<span class="term">侧键</span>记录这一口后，App 接收照片，再交给识别服务判断食物种类。</p>
+          <p>我们已经在原型上完成了相机连接、照片传输和基础食物识别测试。接下来会进一步提高清晰度，缩短传输时间。</p>
+          <a class="text-link" href="zh-gallery.html#camera">查看相机回传的照片</a>
+        </div>
+        <div data-media="pro-camera-closeup" class="pro-proof"><figure class="field-photo " data-media="pro-lens"><a class="magnify" href="assets/field/lens.webp" aria-label="放大查看，Pro 白色手柄前端的摄像头"><img src="assets/field/lens.webp" width="1000" height="562" alt="Pro 白色手柄前端的摄像头" decoding="async" loading="lazy"></a><figcaption>靠近<span class="term">勺头</span>的镜头</figcaption></figure><figure class="capture " data-media="pro-connected"><a class="magnify" href="assets/field/camera.webp" aria-label="放大查看，App 显示相机已连接，并已收到两张照片"><img src="assets/field/camera.webp" width="624" height="1266" alt="App 显示相机已连接，并已收到两张照片" decoding="async" loading="lazy"></a><figcaption>相机已连接</figcaption></figure></div>
+      </div>
+    </section>
+
+    <section class="frame section" id="results">
+      <div class="split split--wide-media evidence-spread">
+        <div class="article-copy">
+          <h2>原型测试结果</h2>
+          <p>我们分别测试了静态称重、运动状态判断和菜品识别，也在实际用餐时验证了从舀起食物到 App 自动记录的完整流程。</p>
+          <p class="source-line">数据来源 · Equimeal 项目报告，第 4、5 节</p>
+          <a class="text-link" href="zh-how-it-works.html#meal">查看真实用餐记录</a><figure class="field-photo setup-photo" data-media="calibration-setup"><a class="magnify" href="assets/field/parts.webp" aria-label="放大查看，组装前的手柄外壳、电池、电路板与勺头"><img src="assets/field/parts.webp" width="840" height="1120" alt="组装前的手柄外壳、电池、电路板与勺头" decoding="async" loading="lazy"></a><figcaption>早期原型的零部件</figcaption></figure>
+        </div>
+        <dl class="facts">
+          <div><dt>≤ 1%</dt><dd><strong class="test-title">静态称重误差</strong>用 10、20、50、100 和 200 克砝码分别测量，每档至少 10 次，剔除明显异常的读数。50 克时误差为 0.3 克，200 克时为 2 克。整餐记录的误差还需单独测量。</dd></div>
+          <div><dt>16 / 20</dt><dd><strong class="test-title">菜品识别</strong>用 20 张菜品照片测试百度菜品识别服务。16 张的首选结果正确，19 张的前三个<span class="term">候选结果</span>里有正确菜名。</dd></div>
+          <div><dt>15 / 15</dt><dd><strong class="test-title">运动状态判断</strong>静止、加速、旋转三种状态各测 5 次，15 次判断都与实际状态一致。</dd></div>
+        </dl>
+      </div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="frame footer-grid">
+  <div class="signature"><a class="wordmark" href="zh-index.html" aria-label="智味勺首页">gramo<span>.</span></a><p>由 Equimeal 团队设计与制作</p></div>
+  <div><h2>了解更多</h2><ul>
+  <li><a href="zh-story.html#team">团队成员</a></li><li><a href="zh-gallery.html">产品影像</a></li>
+  <li><a href="zh-business.html">商业计划</a></li></ul></div>
+  <div><h2>使用帮助</h2><ul>
+  <li><a href="zh-how-it-works.html#app">连接勺子</a></li>
+  <li><a href="zh-how-it-works.html#care">拆洗方法</a></li>
+  <li><a href="zh-faq.html">常见问题</a></li></ul></div>
+  <div class="reach" id="contact"><h2>联系团队</h2><a href="mailto:hello@equimeal.com">hello@equimeal.com</a> <button type="button" hidden data-copy>复制</button><p role="status"></p></div>
+  </div><div class="frame return"><a href="#top">返回顶部 ↑</a></div></footer>
+</body>
+</html>

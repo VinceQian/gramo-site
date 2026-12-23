@@ -1,6 +1,7 @@
 const biteDemo = document.querySelector('[data-bite-demo]');
 
 if (biteDemo) {
+  const zh = document.documentElement.lang === 'zh-CN';
   const action = biteDemo.querySelector('[data-bite-action]');
   const status = biteDemo.querySelector('[data-bite-status]');
   const reading = biteDemo.querySelector('[data-bite-reading]');
@@ -11,17 +12,17 @@ if (biteDemo) {
   function weighExample() {
     biteDemo.dataset.stage = 'weighing';
     action.setAttribute('aria-disabled', 'true');
-    action.textContent = 'Checking stability…';
-    status.textContent = 'Saving the weight of this spoonful.';
+    action.textContent = zh ? '称重中…' : 'Weighing…';
+    status.textContent = zh ? '正在等读数稳定。' : 'Waiting for the reading to settle.';
     reading.textContent = '18 g';
     empty.hidden = false;
     entry.hidden = true;
 
     window.setTimeout(() => {
       biteDemo.dataset.stage = 'ready';
-      action.textContent = 'Simulate taking a bite';
+      action.textContent = zh ? '送到嘴边' : 'Take a bite';
       action.removeAttribute('aria-disabled');
-      status.textContent = '18 grams saved. Simulate mouth contact to log the bite.';
+      status.textContent = zh ? '已锁定 18 克。模拟勺子触碰嘴唇，记下这一口。' : '18 g saved. Take the bite to log it.';
     }, 1000);
   }
 
@@ -29,8 +30,8 @@ if (biteDemo) {
     biteDemo.dataset.stage = 'logged';
     empty.hidden = true;
     entry.hidden = false;
-    action.textContent = 'Weigh another sample';
-    status.textContent = 'One bite added to the meal record: 18 grams.';
+    action.textContent = zh ? '再试一次' : 'Try again';
+    status.textContent = zh ? '第一口已记录，本餐共 18 克。' : 'First bite logged. Your meal total is 18 g.';
 
     const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
     if (reduceMotion || typeof amount.animate !== 'function') return;

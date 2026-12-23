@@ -1,11 +1,13 @@
 (() => {
+  const zh = document.documentElement.lang === 'zh-CN';
   const $ = (s, root = document) => root.querySelector(s);
   const all = (s, root = document) => Array.from(root.querySelectorAll(s));
   if (window.HTMLDialogElement && HTMLDialogElement.prototype.showModal) {
     const dialog = document.createElement('dialog');
     dialog.className = 'dialog-zoom';
-    dialog.setAttribute('aria-label','Enlarged image');
-    dialog.innerHTML = '<button aria-label="Close enlarged image" type="button">×</button><img alt="">';
+    dialog.setAttribute('aria-label',zh ? '图片预览' : 'Enlarged image');
+    dialog.innerHTML = '<button aria-label="Close" type="button">×</button><img alt="">';
+    $('button',dialog).setAttribute('aria-label',zh ? '关闭图片' : 'Close enlarged image');
     document.body.append(dialog);
     dialog.addEventListener('click', () => dialog.close());
     all('.magnify').forEach(link => link.addEventListener('click', e => {
@@ -39,7 +41,7 @@
   const gap = document.querySelector('.navbar') ? 64 : 10;
   const clamp = x => Math.max(0,Math.min(x,1));
   follow.hidden=false;
-  follow.setAttribute('aria-label','Link film playback to scrolling');
+  follow.setAttribute('aria-label',zh ? '跟随滚动播放' : 'Link video to scrolling');
   $('.cues',area).hidden=false;
   function layout() {
     offset=Math.max(gap, (innerHeight-pin.offsetHeight+gap)/2);
@@ -77,11 +79,18 @@
     linked=on;
     area.classList.toggle('is-linked',on);
     follow.setAttribute('aria-pressed',String(on));
-    follow.textContent=on?'Scroll linked':'Follow scroll';
-    if(on)movie.pause();
+    follow.textContent=zh ? (on?'已跟随滚动':'跟随滚动') : (on?'Scroll linked':'Link to scroll');
+    if(on) {
+      movie.pause();
+      if (keep) {
+        const pos=track.getBoundingClientRect();
+        const ratio=clamp(movie.currentTime/24.94);
+        window.scrollBy({top:pos.top-offset+ratio*(pos.height-pin.offsetHeight),behavior:'instant'});
+      }
+    } else target=null;
     if(keep) {
       const shift=pin.getBoundingClientRect().top-before;
-      if(Math.abs(shift)>1)window.scrollBy({top:shift,behavior:'instant'});
+      if(Math.abs(shift)>1 && !on)window.scrollBy({top:shift,behavior:'instant'});
     }
     queue();
   }
